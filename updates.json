@@ -3,9 +3,9 @@
     "stash-glass@maxserv.com": {
       "updates": [
         {
-          "version": "1.27.0",
-          "update_link": "https://github.com/jariverhaard/better-bitbucket/releases/download/v1.27.0/better-bitbucket-1.27.0.xpi",
-          "update_hash": "sha256:a4b3507a8a36d0f1d01c7851940f5c08d391dcbbe763abb9dd1c0d58e6472aa8"
+          "version": "1.28.0",
+          "update_link": "https://github.com/jariverhaard/better-bitbucket/releases/download/v1.28.0/better-bitbucket-1.28.0.xpi",
+          "update_hash": "sha256:f81dc7ccf3da38936bf6c192fd2c00a054ffb0e927288710fe1d94d3bdb4e6b7"
         }
       ]
     }
